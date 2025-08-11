@@ -27,19 +27,26 @@ body {
     border-radius: 20px;
 }
 
+.phone-face {
+    height: 30px;
+    width: 100%;
+    margin: 0px;
+    align-content: center;
+}
+
 .camera {
     margin: auto;
     width: 10px;
     height: 10px;
     background-color: white;
-    border-radius: 100%;    
+    border-radius: 100%;
 }
 
 #phone-screen {
     width: 80%;
-    height: 80%;
+    height: 76%;
     background-color: #cacaca;
-    margin: auto;
+    margin: 0px auto;
     text-align: center;
 }
 
@@ -71,11 +78,9 @@ body {
 
 #buttons {
     display: flex;
-    width: 250px;
-    height: 60px;
+    height: 40px;
     justify-content: space-evenly;
     align-items: center;
-    margin: auto;
 }
 
 #buttons > button {

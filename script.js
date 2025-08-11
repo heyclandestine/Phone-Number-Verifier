@@ -13,18 +13,17 @@ function clearResults() {
 
 //Check Button Logic
 checkButton.addEventListener("click", numberToArray);
+userInput.addEventListener("keydown", (x) => x.key==="Enter" ? numberToArray() : 0)
 
 function numberToArray(num) {
     if (userInput.value == "") {
         alert("Please provide a phone number");
     } else {
     num = userInput.value;
-    console.log(num.length);
-    const matchRegex = /^[1\s]?\d{10}$/
-    const testNum = num.replace(/\D/g, "");
-    console.log(testNum);
+    const matchRegex = /^(1\s?)?(\(\d{3}\))-?\s?\d{3}-?\s?(\d{4})$|^(1\s?)?(\d{3})-?\s?\d{3}?-?\s?(\d{4})$|^([1\s?]?\d{10})$/;
+    console.log(num);
 
-    if (matchRegex.test(num.replace(/\D/g,""))) { 
+    if (matchRegex.test(num)) { 
         const div = document.createElement("div");
         div.className = "result-box";
         results.appendChild(div);
